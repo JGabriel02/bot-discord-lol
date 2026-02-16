@@ -1,6 +1,7 @@
-const { Client, GatewayIntentBits } = require("discord.js");
-const fs = require("fs");
 require("dotenv").config();
+const { Client, GatewayIntentBits, Collection } = require("discord.js");
+const fs = require("fs");
+const path = require("path");
 
 const client = new Client({
   intents: [
@@ -10,9 +11,15 @@ const client = new Client({
   ]
 });
 
-client.commands = new Map();
+client.commands = new Collection();
 
-for (const file of fs.readdirSync("./commands")) {
+// Carregar comandos
+const commandsPath = path.join(__dirname, "commands");
+const commandFiles = fs.readdirSync(commandsPath).filter(file =>
+  file.endsWith(".js")
+);
+
+for (const file of commandFiles) {
   const command = require(`./commands/${file}`);
   client.commands.set(command.name, command);
 }
@@ -22,10 +29,10 @@ client.once("ready", () => {
 });
 
 client.on("messageCreate", message => {
-  if (!message.content.startsWith("!")) return;
   if (message.author.bot) return;
+  if (!message.content.startsWith("!")) return;
 
-  const args = message.content.slice(1).split(" ");
+  const args = message.content.slice(1).trim().split(/ +/);
   const commandName = args.shift().toLowerCase();
 
   const command = client.commands.get(commandName);

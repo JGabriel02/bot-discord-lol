@@ -1,3 +1,4 @@
+const { EmbedBuilder } = require("discord.js");
 const champions = require("../data/champions.json");
 
 const roles = ["Top", "JG", "Mid", "ADC", "Sup"];
@@ -8,38 +9,46 @@ function randomFromArray(array) {
 
 module.exports = {
   name: "comp",
+
   execute(message) {
     const usados = [];
     const resultado = {};
 
     for (const role of roles) {
-      const candidatos = champions.filter(
+      const disponiveis = champions.filter(
         champ =>
           champ.roles.includes(role) &&
           !usados.includes(champ.id)
       );
 
-      if (candidatos.length === 0) {
+      if (disponiveis.length === 0) {
         message.channel.send(
-          `❌ Não encontrei campeões para a rota **${role}**`
+          `❌ Não há campeões suficientes para a rota **${role}**`
         );
         return;
       }
 
-      const escolhido = randomFromArray(candidatos);
-
+      const escolhido = randomFromArray(disponiveis);
       usados.push(escolhido.id);
-      resultado[role] = escolhido.name;
+      resultado[role] = escolhido;
     }
 
-    message.channel.send(
-`🧩 **COMPOSIÇÃO GERADA**
+    const splashUrl =
+      `https://ddragon.leagueoflegends.com/cdn/img/champion/splash/${resultado.Mid.id}_0.jpg`;
 
-🛡️ **Top:** ${resultado.Top}
-🌲 **Jungle:** ${resultado.JG}
-🔥 **Mid:** ${resultado.Mid}
-🏹 **ADC:** ${resultado.ADC}
-💖 **Support:** ${resultado.Sup}`
-    );
+    const embed = new EmbedBuilder()
+      .setTitle("🧩 Composição Gerada")
+      .setColor(0x0ac8b9)
+      .setDescription(
+`🛡️ **Top:** ${resultado.Top.name}
+🌲 **Jungle:** ${resultado.JG.name}
+🔥 **Mid:** ${resultado.Mid.name}
+🏹 **ADC:** ${resultado.ADC.name}
+💖 **Support:** ${resultado.Sup.name}`
+      )
+      .setImage(splashUrl)
+      .setFooter({ text: "Boa sorte na soloQ 👊" });
+
+    message.channel.send({ embeds: [embed] });
   }
 };
