@@ -1,0 +1,1034 @@
+[
+  {
+    "id": "Aatrox",
+    "name": "Aatrox",
+    "title": "a Espada Darkin",
+    "roles": ["Top", "JG"]
+  },
+  {
+    "id": "Ahri",
+    "name": "Ahri",
+    "title": "a Raposa de Nove Caudas",
+    "roles": ["Mid"]
+  },
+  {
+    "id": "Akali",
+    "name": "Akali",
+    "title": "a Assassina Renegada",
+    "roles": ["Mid", "Top"]
+  },
+  {
+    "id": "Akshan",
+    "name": "Akshan",
+    "title": "o Sentinela Rebelde",
+    "roles": ["Mid"]
+  },
+  {
+    "id": "Alistar",
+    "name": "Alistar",
+    "title": "o Minotauro",
+    "roles": ["Sup"]
+  },
+  {
+    "id": "Ambessa",
+    "name": "Ambessa",
+    "title": "Matriarca da Guerra",
+    "roles": ["Top","JG"]
+  },
+  {
+    "id": "Amumu",
+    "name": "Amumu",
+    "title": "a Múmia Triste",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Anivia",
+    "name": "Anivia",
+    "title": "a Criofênix",
+    "roles": ["Mid"]
+  },
+  {
+    "id": "Annie",
+    "name": "Annie",
+    "title": "a Criança Sombria",
+    "roles": ["Mid"]
+  },
+  {
+    "id": "Aphelios",
+    "name": "Aphelios",
+    "title": "a Arma dos Devotos",
+    "roles": ["ADC"]
+  },
+  {
+    "id": "Ashe",
+    "name": "Ashe",
+    "title": "a Arqueira do Gelo",
+    "roles": ["ADC", "Sup"]
+  },
+  {
+    "id": "AurelionSol",
+    "name": "Aurelion Sol",
+    "title": "o Forjador de Estrelas",
+    "roles": ["Mid"]
+  },
+  {
+    "id": "Aurora",
+    "name": "Aurora",
+    "title": "a Bruxa Entre Mundos",
+    "roles": ["Mid"]
+  },
+  {
+    "id": "Azir",
+    "name": "Azir",
+    "title": "o Imperador das Areias",
+    "roles": ["Mid"]
+  },
+  {
+    "id": "Bard",
+    "name": "Bardo",
+    "title": "o Protetor Andarilho",
+    "roles": ["Sup"]
+  },
+  {
+    "id": "Belveth",
+    "name": "Bel'Veth",
+    "title": "a Imperatriz do Vazio",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Blitzcrank",
+    "name": "Blitzcrank",
+    "title": "o Grande Golem a Vapor",
+    "roles": ["Sup"]
+  },
+  {
+    "id": "Brand",
+    "name": "Brand",
+    "title": "a Vingança Flamejante",
+    "roles": ["Mid", "Sup", "JG"]
+  },
+  {
+    "id": "Braum",
+    "name": "Braum",
+    "title": "o Coração de Freljord",
+    "roles": ["Sup"]
+  },
+  {
+    "id": "Briar",
+    "name": "Briar",
+    "title": "a Fome Contida",
+    "roles": ["JG", "Top"]
+  },
+  {
+    "id": "Caitlyn",
+    "name": "Caitlyn",
+    "title": "a Xerife de Piltover",
+    "roles": ["ADC"]
+  },
+  {
+    "id": "Camille",
+    "name": "Camille",
+    "title": "a Sombra de Aço",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Cassiopeia",
+    "name": "Cassiopeia",
+    "title": "o Abraço da Serpente",
+    "roles": ["Mid"]
+  },
+  {
+    "id": "Chogath",
+    "name": "Cho'Gath",
+    "title": "o Terror do Vazio",
+    "roles": ["Top", "Mid"]
+  },
+  {
+    "id": "Corki",
+    "name": "Corki",
+    "title": "o Bombardeiro Ousado",
+    "roles": ["ADC", "Mid"]
+  },
+  {
+    "id": "Darius",
+    "name": "Darius",
+    "title": "a Mão de Noxus",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Diana",
+    "name": "Diana",
+    "title": "o Escárnio da Lua",
+    "roles": ["Mid", "JG"]
+  },
+  {
+    "id": "Draven",
+    "name": "Draven",
+    "title": "o Carrasco de Noxus",
+    "roles": ["ADC"]
+  },
+  {
+    "id": "DrMundo",
+    "name": "Dr. Mundo",
+    "title": "o Louco de Zaun",
+    "roles": ["Top", "JG"]
+  },
+  {
+    "id": "Ekko",
+    "name": "Ekko",
+    "title": "o Rapaz que Estilhaçou o Tempo",
+    "roles": ["Mid", "JG"]
+  },
+  {
+    "id": "Elise",
+    "name": "Elise",
+    "title": "a Aranha Rainha",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Evelynn",
+    "name": "Evelynn",
+    "title": "o Abraço da Agonia",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Ezreal",
+    "name": "Ezreal",
+    "title": "o Explorador Pródigo",
+    "roles": ["ADC"]
+  },
+  {
+    "id": "Fiddlesticks",
+    "name": "Fiddlesticks",
+    "title": "o Terror Ancestral",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Fiora",
+    "name": "Fiora",
+    "title": "a Grande Duelista",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Fizz",
+    "name": "Fizz",
+    "title": "o Trapaceiro das Marés",
+    "roles": ["Mid"]
+  },
+  {
+    "id": "Galio",
+    "name": "Galio",
+    "title": "o Colosso",
+    "roles": ["Mid", "Sup"]
+  },
+  {
+    "id": "Gangplank",
+    "name": "Gangplank",
+    "title": "o Terror dos Doze Mares",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Garen",
+    "name": "Garen",
+    "title": "o Poder de Demacia",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Gnar",
+    "name": "Gnar",
+    "title": "o Yordle Pré-Histórico",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Gragas",
+    "name": "Gragas",
+    "title": "o Badernista",
+    "roles": ["Top", "JG"]
+  },
+  {
+    "id": "Graves",
+    "name": "Graves",
+    "title": "o Foragido",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Gwen",
+    "name": "Gwen",
+    "title": "A Costureira Encantada",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Hecarim",
+    "name": "Hecarim",
+    "title": "a Sombra da Guerra",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Heimerdinger",
+    "name": "Heimerdinger",
+    "title": "o Inventor Idolatrado",
+    "roles": ["Mid", "Top", "Sup"]
+  },
+  {
+    "id": "Hwei",
+    "name": "Hwei",
+    "title": "o Visionário",
+    "roles": ["Mid"]
+  },
+  {
+    "id": "Illaoi",
+    "name": "Illaoi",
+    "title": "a Sacerdotisa Cráquem",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Irelia",
+    "name": "Irelia",
+    "title": "a Dançarina das Lâminas",
+    "roles": ["Top", "Mid"]
+  },
+  {
+    "id": "Ivern",
+    "name": "Ivern",
+    "title": "o Pai do Verde",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Janna",
+    "name": "Janna",
+    "title": "a Fúria da Tormenta",
+    "roles": ["Sup"]
+  },
+  {
+    "id": "JarvanIV",
+    "name": "Jarvan IV",
+    "title": "o Exemplo de Demacia",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Jax",
+    "name": "Jax",
+    "title": "o Grão-Mestre das Armas",
+    "roles": ["Top", "JG"]
+  },
+  {
+    "id": "Jayce",
+    "name": "Jayce",
+    "title": "o Defensor do Amanhã",
+    "roles": ["Top", "JG", "Mid"]
+  },
+  {
+    "id": "Jhin",
+    "name": "Jhin",
+    "title": "o Virtuoso",
+    "roles": ["ADC"]
+  },
+  {
+    "id": "Jinx",
+    "name": "Jinx",
+    "title": "o Gatilho Desenfreado",
+    "roles": ["ADC"]
+  },
+  {
+    "id": "Kaisa",
+    "name": "Kai'Sa",
+    "title": "a Filha do Vazio",
+    "roles": ["ADC", "Mid"]
+  },
+  {
+    "id": "Kalista",
+    "name": "Kalista",
+    "title": "a Lança da Vingança",
+    "roles": ["ADC"]
+  },
+  {
+    "id": "Karma",
+    "name": "Karma",
+    "title": "a Iluminada",
+    "roles": ["Sup"]
+  },
+  {
+    "id": "Karthus",
+    "name": "Karthus",
+    "title": "a Voz Mortal",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Kassadin",
+    "name": "Kassadin",
+    "title": "o Andarilho do Vazio",
+    "roles": ["Mid"]
+  },
+  {
+    "id": "Katarina",
+    "name": "Katarina",
+    "title": "a Lâmina Sinistra",
+    "roles": ["Mid"]
+  },
+  {
+    "id": "Kayle",
+    "name": "Kayle",
+    "title": "a Justa",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Kayn",
+    "name": "Kayn",
+    "title": "o Ceifador das Sombras",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Kennen",
+    "name": "Kennen",
+    "title": "o Coração da Tempestade",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Khazix",
+    "name": "Kha'Zix",
+    "title": "o Ceifador do Vazio",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Kindred",
+    "name": "Kindred",
+    "title": "os Caçadores Eternos",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Kled",
+    "name": "Kled",
+    "title": "o Cavaleiro Intratável",
+    "roles": ["Top"]
+  },
+  {
+    "id": "KogMaw",
+    "name": "Kog'Maw",
+    "title": "a Boca do Abismo",
+    "roles": ["ADC"]
+  },
+  {
+    "id": "KSante",
+    "name": "K'Sante",
+    "title": "o Orgulho de Nazumah.",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Leblanc",
+    "name": "LeBlanc",
+    "title": "a Farsante",
+    "roles": ["Mid"]
+  },
+  {
+    "id": "LeeSin",
+    "name": "Lee Sin",
+    "title": "o Monge Cego",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Leona",
+    "name": "Leona",
+    "title": "a Alvorada Radiante",
+    "roles": ["Sup"]
+  },
+  {
+    "id": "Lillia",
+    "name": "Lillia",
+    "title": "o Florir Receoso",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Lissandra",
+    "name": "Lissandra",
+    "title": "a Bruxa Gélida",
+    "roles": ["Mid"]
+  },
+  {
+    "id": "Lucian",
+    "name": "Lucian",
+    "title": "o Purificador",
+    "roles": ["ADC"]
+  },
+  {
+    "id": "Lulu",
+    "name": "Lulu",
+    "title": "a Fada Feiticeira",
+    "roles": ["Sup"]
+  },
+  {
+    "id": "Lux",
+    "name": "Lux",
+    "title": "a Dama da Luz",
+    "roles": ["Mid", "Sup"]
+  },
+  {
+    "id": "Malphite",
+    "name": "Malphite",
+    "title": "o Fragmento do Monolito",
+    "roles": ["Top", "JG"]
+  },
+  {
+    "id": "Malzahar",
+    "name": "Malzahar",
+    "title": "o Profeta do Vazio",
+    "roles": ["Mid", "Top"]
+  },
+  {
+    "id": "Maokai",
+    "name": "Maokai",
+    "title": "o Ente Sinistro",
+    "roles": ["JG", "Sup"]
+  },
+  {
+    "id": "MasterYi",
+    "name": "Master Yi",
+    "title": "o Espadachim Wuju",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Mel",
+    "name": "Mel",
+    "title": "o Reflexo da Alma",
+    "roles": ["Mid", "Sup"]
+  },
+  {
+    "id": "Milio",
+    "name": "Milio",
+    "title": "A Chama Gentil",
+    "roles": ["Sup"]
+  },
+  {
+    "id": "MissFortune",
+    "name": "Miss Fortune",
+    "title": "a Caçadora de Recompensas",
+    "roles": ["ADC"]
+  },
+  {
+    "id": "MonkeyKing",
+    "name": "Wukong",
+    "title": "o Macaco Rei",
+    "roles": ["JG", "Top"]
+  },
+  {
+    "id": "Mordekaiser",
+    "name": "Mordekaiser",
+    "title": "o Revenã de Ferro",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Morgana",
+    "name": "Morgana",
+    "title": "a Caída",
+    "roles": ["Sup", "Mid"]
+  },
+  {
+    "id": "Naafiri",
+    "name": "Naafiri",
+    "title": "Fera das Cem Mordidas",
+    "roles": ["Mid", "JG"]
+  },
+  {
+    "id": "Nami",
+    "name": "Nami",
+    "title": "a Conjuradora das Marés",
+    "roles": ["Sup"]
+  },
+  {
+    "id": "Nasus",
+    "name": "Nasus",
+    "title": "o Curador das Areias",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Nautilus",
+    "name": "Nautilus",
+    "title": "o Titã das Profundezas",
+    "roles": ["Sup"]
+  },
+  {
+    "id": "Neeko",
+    "name": "Neeko",
+    "title": "a Camaleoa Curiosa",
+    "roles": ["Mid", "Sup", "JG"]
+  },
+  {
+    "id": "Nidalee",
+    "name": "Nidalee",
+    "title": "a Caçadora Bestial",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Nilah",
+    "name": "Nilah",
+    "title": "a Alegria Irrestrita",
+    "roles": ["ADC"]
+  },
+  {
+    "id": "Nocturne",
+    "name": "Nocturne",
+    "title": "o Eterno Pesadelo",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Nunu",
+    "name": "Nunu e Willump",
+    "title": "o Garoto e seu Yeti",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Olaf",
+    "name": "Olaf",
+    "title": "o Berserker",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Orianna",
+    "name": "Orianna",
+    "title": "a Donzela Mecânica",
+    "roles": ["Mid"]
+  },
+  {
+    "id": "Ornn",
+    "name": "Ornn",
+    "title": "O Fogo sob a Montanha",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Pantheon",
+    "name": "Pantheon",
+    "title": "a Lança Indestrutível",
+    "roles": ["Top", "JG", "Mid", "Sup"]
+  },
+  {
+    "id": "Poppy",
+    "name": "Poppy",
+    "title": "a Guardiã do Martelo",
+    "roles": ["Top", "JG"]
+  },
+  {
+    "id": "Pyke",
+    "name": "Pyke",
+    "title": "o Estripador das Águas Sangrentas",
+    "roles": ["Sup"]
+  },
+  {
+    "id": "Qiyana",
+    "name": "Qiyana",
+    "title": "a Imperatriz dos Elementos",
+    "roles": ["Mid", "JG"]
+  },
+  {
+    "id": "Quinn",
+    "name": "Quinn",
+    "title": "as Asas de Demacia",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Rakan",
+    "name": "Rakan",
+    "title": "O Charmoso",
+    "roles": ["Sup"]
+  },
+  {
+    "id": "Rammus",
+    "name": "Rammus",
+    "title": "o Tatu Blindado",
+    "roles": ["JG"]
+  },
+  {
+    "id": "RekSai",
+    "name": "Rek'Sai",
+    "title": "a Escavadora do Vazio",
+    "roles": ["JG", "Top"]
+  },
+  {
+    "id": "Rell",
+    "name": "Rell",
+    "title": "a Dama de Ferro",
+    "roles": ["Sup"]
+  },
+  {
+    "id": "Renata",
+    "name": "Renata Glasc",
+    "title": "a Baronesa da Química",
+    "roles": ["Sup"]
+  },
+  {
+    "id": "Renekton",
+    "name": "Renekton",
+    "title": "o Carniceiro das Areias",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Rengar",
+    "name": "Rengar",
+    "title": "o Acossador da Alcateia",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Riven",
+    "name": "Riven",
+    "title": "a Exilada",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Rumble",
+    "name": "Rumble",
+    "title": "a Ameaça Mecânica",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Ryze",
+    "name": "Ryze",
+    "title": "o Mago Rúnico",
+    "roles": ["Mid"]
+  },
+  {
+    "id": "Samira",
+    "name": "Samira",
+    "title": "a Rosa do Deserto",
+    "roles": ["ADC"]
+  },
+  {
+    "id": "Sejuani",
+    "name": "Sejuani",
+    "title": "a Fúria do Norte",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Senna",
+    "name": "Senna",
+    "title": "A Redentora",
+    "roles": ["Sup", "ADC"]
+  },
+  {
+    "id": "Seraphine",
+    "name": "Seraphine",
+    "title": "a Cantora Sonhadora",
+    "roles": ["Sup", "ADC", "Mid"]
+  },
+  {
+    "id": "Sett",
+    "name": "Sett",
+    "title": "o Chefe",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Shaco",
+    "name": "Shaco",
+    "title": "o Bufão Demoníaco",
+    "roles": ["JG", "Sup"]
+  },
+  {
+    "id": "Shen",
+    "name": "Shen",
+    "title": "o Olho do Crepúsculo",
+    "roles": ["Top", "JG", "Sup"]
+  },
+  {
+    "id": "Shyvana",
+    "name": "Shyvana",
+    "title": "a Meio-Dragão",
+    "roles": ["JG", "Top"]
+  },
+  {
+    "id": "Singed",
+    "name": "Singed",
+    "title": "o Químico Louco",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Sion",
+    "name": "Sion",
+    "title": "o Colosso Morto-Vivo",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Sivir",
+    "name": "Sivir",
+    "title": "a Mestra da Batalha",
+    "roles": ["ADC"]
+  },
+  {
+    "id": "Skarner",
+    "name": "Skarner",
+    "title": "o Soberano Primordial",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Smolder",
+    "name": "Smolder",
+    "title": "o Filhote Flamejante",
+    "roles": ["ADC"]
+  },
+  {
+    "id": "Sona",
+    "name": "Sona",
+    "title": "a Mestra das Cordas",
+    "roles": ["Sup"]
+  },
+  {
+    "id": "Soraka",
+    "name": "Soraka",
+    "title": "a Filha das Estrelas",
+    "roles": ["Sup"]
+  },
+  {
+    "id": "Swain",
+    "name": "Swain",
+    "title": "o Grande General Noxiano",
+    "roles": ["Sup", "Mid", "ADC", "Top"]
+  },
+  {
+    "id": "Sylas",
+    "name": "Sylas",
+    "title": "o Abjugado",
+    "roles": ["Mid", "JG", "Top"]
+  },
+  {
+    "id": "Syndra",
+    "name": "Syndra",
+    "title": "a Soberana Sombria",
+    "roles": ["Mid"]
+  },
+  {
+    "id": "TahmKench",
+    "name": "Tahm Kench",
+    "title": "o Rei do Rio",
+    "roles": ["Top", "Sup"]
+  },
+  {
+    "id": "Taliyah",
+    "name": "Taliyah",
+    "title": "a Tecelã de Pedras",
+    "roles": ["Mid"]
+  },
+  {
+    "id": "Talon",
+    "name": "Talon",
+    "title": "a Sombra da Lâmina",
+    "roles": ["Mid", "JG"]
+  },
+  {
+    "id": "Taric",
+    "name": "Taric",
+    "title": "o Escudo de Valoran",
+    "roles": ["Sup"]
+  },
+  {
+    "id": "Teemo",
+    "name": "Teemo",
+    "title": "o Explorador Veloz",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Thresh",
+    "name": "Thresh",
+    "title": "o Guardião das Correntes",
+    "roles": ["Sup"]
+  },
+  {
+    "id": "Tristana",
+    "name": "Tristana",
+    "title": "a Artilheira Yordle",
+    "roles": ["ADC"]
+  },
+  {
+    "id": "Trundle",
+    "name": "Trundle",
+    "title": "o Rei dos Trolls",
+    "roles": ["Top", "JG"]
+  },
+  {
+    "id": "Tryndamere",
+    "name": "Tryndamere",
+    "title": "o Rei Bárbaro",
+    "roles": ["Top"]
+  },
+  {
+    "id": "TwistedFate",
+    "name": "Twisted Fate",
+    "title": "o Mestre das Cartas",
+    "roles": ["Mid"]
+  },
+  {
+    "id": "Twitch",
+    "name": "Twitch",
+    "title": "o Semeador da Peste",
+    "roles": ["ADC"]
+  },
+  {
+    "id": "Udyr",
+    "name": "Udyr",
+    "title": "o Andarilho Espiritual",
+    "roles": ["JG", "Top"]
+  },
+  {
+    "id": "Urgot",
+    "name": "Urgot",
+    "title": "o Encouraçado",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Varus",
+    "name": "Varus",
+    "title": "a Flecha da Vingança",
+    "roles": ["ADC", "Mid"]
+  },
+  {
+    "id": "Vayne",
+    "name": "Vayne",
+    "title": "a Caçadora Noturna",
+    "roles": ["ADC", "Top"]
+  },
+  {
+    "id": "Veigar",
+    "name": "Veigar",
+    "title": "o Pequeno Mestre do Mal",
+    "roles": ["Mid"]
+  },
+  {
+    "id": "Velkoz",
+    "name": "Vel'Koz",
+    "title": "o Olho do Vazio",
+    "roles": ["Mid", "Sup"]
+  },
+  {
+    "id": "Vex",
+    "name": "Vex",
+    "title": "a Melancolista",
+    "roles": ["Mid"]
+  },
+  {
+    "id": "Vi",
+    "name": "Vi",
+    "title": "a Defensora de Piltover",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Viego",
+    "name": "Viego",
+    "title": "O Rei Destruído",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Viktor",
+    "name": "Viktor",
+    "title": "o Arauto do Arcano",
+    "roles": ["Mid"]
+  },
+  {
+    "id": "Vladimir",
+    "name": "Vladimir",
+    "title": "o Sanguinário Escarlate",
+    "roles": ["Mid", "Top"]
+  },
+  {
+    "id": "Volibear",
+    "name": "Volibear",
+    "title": "a Tempestade Implacável",
+    "roles": ["Top", "JG"]
+  },
+  {
+    "id": "Warwick",
+    "name": "Warwick",
+    "title": "a Ira Desimpedida de Zaun",
+    "roles": ["JG", "Top"]
+  },
+  {
+    "id": "Xayah",
+    "name": "Xayah",
+    "title": "a Rebelde",
+    "roles": ["ADC"]
+  },
+  {
+    "id": "Xerath",
+    "name": "Xerath",
+    "title": "o Mago Ascendente",
+    "roles": ["Mid", "Sup"]
+  },
+  {
+    "id": "XinZhao",
+    "name": "Xin Zhao",
+    "title": "o Senescal de Demacia",
+    "roles": ["JG"]
+  },
+  {
+    "id": "Yasuo",
+    "name": "Yasuo",
+    "title": "o Imperdoável",
+    "roles": ["Mid", "Top", "ADC"]
+  },
+  {
+    "id": "Yone",
+    "name": "Yone",
+    "title": "o Inesquecido",
+    "roles": ["Mid", "Top"]
+  },
+  {
+    "id": "Yorick",
+    "name": "Yorick",
+    "title": "o Pastor de Almas",
+    "roles": ["Top"]
+  },
+  {
+    "id": "Yunara",
+    "name": "Yunara",
+    "title": "a Fé Inabalável",
+    "roles": ["ADC"]
+  },
+  {
+    "id": "Yuumi",
+    "name": "Yuumi",
+    "title": "a Gata Mágica",
+    "roles": ["Sup"]
+  },
+  {
+    "id": "Zaahen",
+    "name": "Zaahen",
+    "title": "O Indissociável",
+    "roles": ["Top", "JG"]
+  },
+  {
+    "id": "Zac",
+    "name": "Zac",
+    "title": "a Arma Secreta",
+    "roles": ["JG", "Top"]
+  },
+  {
+    "id": "Zed",
+    "name": "Zed",
+    "title": "o Mestre das Sombras",
+    "roles": ["Mid", "JG"]
+  },
+  {
+    "id": "Zeri",
+    "name": "Zeri",
+    "title": "A Faísca de Zaun",
+    "roles": ["ADC"]
+  },
+  {
+    "id": "Ziggs",
+    "name": "Ziggs",
+    "title": "o Especialista em Hexplosivos",
+    "roles": ["ADC", "Mid"]
+  },
+  {
+    "id": "Zilean",
+    "name": "Zilean",
+    "title": "o Guardião do Tempo",
+    "roles": ["Sup"]
+  },
+  {
+    "id": "Zoe",
+    "name": "Zoe",
+    "title": "o Aspecto do Crepúsculo",
+    "roles": ["Mid", "Sup"]
+  },
+  {
+    "id": "Zyra",
+    "name": "Zyra",
+    "title": "a Ascensão dos Espinhos",
+    "roles": ["Sup"]
+  }
+]
